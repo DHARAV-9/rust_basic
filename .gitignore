@@ -1,0 +1,10 @@
+# Ignore compiled binaries
+calculator
+if_else
+test
+
+# Or ignore everything except .rs, .md, and .gitignore:
+# *
+# !*.rs
+# !*.md
+# !.gitignore
