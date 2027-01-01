@@ -2,6 +2,8 @@
 calculator
 if_else
 test
+loop
+
 
 # Or ignore everything except .rs, .md, and .gitignore:
 # *
